@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Local Growth Studio | Social Media & Crescita Clienti</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#0b0f14;
+color:white;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero{
+max-width:900px;
+}
+
+.hero h1{
+font-size:72px;
+font-weight:700;
+line-height:1;
+margin-bottom:25px;
+}
+
+.hero h1 span{
+color:#4da3ff;
+}
+
+.hero p{
+font-size:20px;
+opacity:.85;
+line-height:1.7;
+max-width:700px;
+margin:auto;
+}
+
+.buttons{
+margin-top:35px;
+display:flex;
+justify-content:center;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:15px 28px;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+display:inline-block;
+}
+
+.primary{
+background:#4da3ff;
+color:black;
+}
+
+.primary:hover{
+transform:translateY(-3px);
+}
+
+.secondary{
+border:1px solid rgba(255,255,255,.15);
+background:rgba(255,255,255,.05);
+color:white;
+}
+
+.secondary:hover{
+background:rgba(255,255,255,.1);
+}
+
+section{
+padding:100px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.section-sub{
+opacity:.7;
+line-height:1.8;
+max-width:750px;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#121923;
+border:1px solid rgba(255,255,255,.06);
+padding:30px;
+border-radius:22px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#4da3ff;
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:24px;
+}
+
+.card p{
+opacity:.75;
+line-height:1.7;
+}
+
+.highlight{
+color:#4da3ff;
+font-weight:600;
+}
+
+.process{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.step{
+background:#101720;
+padding:25px;
+border-radius:18px;
+border:1px solid rgba(255,255,255,.05);
+}
+
+.step-number{
+font-size:40px;
+font-weight:700;
+color:#4da3ff;
+margin-bottom:10px;
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.price-card{
+background:#121923;
+padding:35px;
+border-radius:24px;
+border:1px solid rgba(255,255,255,.06);
+position:relative;
+overflow:hidden;
+}
+
+.price-card.featured{
+border:1px solid #4da3ff;
+transform:scale(1.03);
+}
+
+.price{
+font-size:42px;
+font-weight:700;
+margin:20px 0;
+color:#4da3ff;
+}
+
+ul{
+list-style:none;
+margin-top:20px;
+}
+
+ul li{
+margin-bottom:12px;
+opacity:.8;
+}
+
+.cta{
+text-align:center;
+padding:120px 20px;
+}
+
+.cta h2{
+font-size:52px;
+margin-bottom:20px;
+}
+
+footer{
+padding:40px 20px;
+text-align:center;
+opacity:.5;
+font-size:14px;
+border-top:1px solid rgba(255,255,255,.05);
+margin-top:60px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:48px;
+}
+
+.section-title{
+font-size:34px;
+}
+
+.cta h2{
+font-size:38px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>
+Local <span>Growth</span><br>
+Studio
+</h1>
+
+<p>
+Aiutiamo attività locali, brand e negozi a crescere su Instagram e TikTok con contenuti che attirano clienti reali.
+Gestiamo le tue pagine social, creiamo video virali e trasformiamo visualizzazioni in guadagni.
+</p>
+
+<div class="buttons">
+<a href="#services" class="btn primary">Scopri i servizi</a>
+<a href="#contact" class="btn secondary">Contattaci</a>
+</div>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="section-title">
+🚀 Facciamo crescere il tuo business online
+</h2>
+
+<p class="section-sub">
+Oggi se un’attività non comunica bene sui social, perde clienti ogni giorno.
+Noi creiamo contenuti moderni, veloci e coinvolgenti per aumentare visibilità, clienti e prenotazioni.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>📱 Gestione Instagram</h3>
+<p>
+Gestiamo il tuo profilo: post, storie, strategia, bio, crescita e presenza online professionale.
+</p>
+</div>
+
+<div class="card">
+<h3>🎥 Video TikTok & Reels</h3>
+<p>
+Creiamo contenuti brevi e dinamici ottimizzati per attirare clienti e aumentare visualizzazioni.
+</p>
+</div>
+
+<div class="card">
+<h3>📈 Crescita Clienti Locali</h3>
+<p>
+Non solo followers. Il nostro obiettivo è portare persone reali nel tuo negozio o nella tua attività.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">
+💡 Come lavoriamo
+</h2>
+
+<p class="section-sub">
+Analizziamo il tuo business, costruiamo una strategia semplice ed efficace e iniziamo a pubblicare contenuti che fanno parlare della tua attività.
+</p>
+
+<div class="process">
+
+<div class="step">
+<div class="step-number">01</div>
+<h3>Analisi</h3>
+<p>Studiamo il tuo profilo e i tuoi competitor.</p>
+</div>
+
+<div class="step">
+<div class="step-number">02</div>
+<h3>Creazione contenuti</h3>
+<p>Produciamo foto, video e reels moderni.</p>
+</div>
+
+<div class="step">
+<div class="step-number">03</div>
+<h3>Gestione social</h3>
+<p>Pubblicazione, ottimizzazione e crescita del profilo.</p>
+</div>
+
+<div class="step">
+<div class="step-number">04</div>
+<h3>Risultati</h3>
+<p>Più visibilità, clienti e prenotazioni.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+🔥 Perché scegliere noi
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Contenuti moderni</h3>
+<p>
+Creiamo contenuti pensati per Instagram e TikTok nel 2026, non post vecchi stile Facebook.
+</p>
+</div>
+
+<div class="card">
+<h3>Strategia semplice</h3>
+<p>
+Niente cose complicate: contenuti che attirano attenzione e convertono persone in clienti.
+</p>
+</div>
+
+<div class="card">
+<h3>Immagine premium</h3>
+<p>
+Facciamo apparire la tua attività moderna, affidabile e professionale online.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+💰 Pacchetti
+</h2>
+
+<p class="section-sub">
+Servizi flessibili per attività locali, ristoranti, palestre, barber, negozi e brand.
+</p>
+
+<div class="pricing">
+
+<div class="price-card">
+
+<h3>Starter</h3>
+
+<div class="price">€150</div>
+
+<p>Ideale per iniziare.</p>
+
+<ul>
+<li>✔ Gestione Instagram base</li>
+<li>✔ 2 video reels</li>
+<li>✔ Ottimizzazione profilo</li>
+<li>✔ Supporto messaggi</li>
+</ul>
+
+</div>
+
+<div class="price-card featured">
+
+<h3>Growth</h3>
+
+<div class="price">€300</div>
+
+<p>Il più scelto.</p>
+
+<ul>
+<li>✔ Gestione completa</li>
+<li>✔ 4-6 reels professionali</li>
+<li>✔ Strategia crescita</li>
+<li>✔ Storytelling brand</li>
+<li>✔ Maggiore visibilità locale</li>
+</ul>
+
+</div>
+
+<div class="price-card">
+
+<h3>Premium</h3>
+
+<div class="price">€500+</div>
+
+<p>Per chi vuole dominare online.</p>
+
+<ul>
+<li>✔ Contenuti avanzati</li>
+<li>✔ Gestione TikTok + Instagram</li>
+<li>✔ Crescita aggressiva</li>
+<li>✔ Branding professionale</li>
+<li>✔ Supporto prioritario</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta" id="contact">
+
+<h2>
+📩 Facciamo crescere il tuo business
+</h2>
+
+<p class="section-sub" style="margin:auto;">
+Scrivici per iniziare a costruire una presenza online che porta clienti veri.
+</p>
+
+<div class="buttons">
+<a href="mailto:localgrowthstudio@gmail.com" class="btn primary">
+Invia richiesta
+</a>
+
+<a href="https://instagram.com" class="btn secondary">
+Instagram
+</a>
+</div>
+
+</section>
+
+<footer>
+Local Growth Studio © 2026 — Social Media Growth Agency
+</footer>
+
+</body>
+</html>
